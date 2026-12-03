@@ -1,4 +1,4 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=David%20Timan%C3%A1&fontSize=54&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=CTO%20%26%20AI%20Solutions%20Architect&descAlignY=58&descSize=20" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&reversal=false&text=David%20Timan%C3%A1&fontSize=54&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=CTO%20%26%20AI%20Solutions%20Architect&descAlignY=58&descSize=20" width="100%"/>
 
 <p align="center">
   <a href="https://github.com/davidtimana">
