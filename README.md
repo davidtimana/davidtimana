@@ -2,7 +2,7 @@
 
 <p align="center">
   <a href="https://github.com/davidtimana">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=640&lines=Founder+%26+CTO+%40+AI+Flex;Agentic+AI+%C2%B7+Machine+Learning+%C2%B7+Computer+Vision;Cloud+architecture+on+AWS+%26+GCP;15+years+building+software" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=760&lines=Founder+%26+CTO+%40+AI+Flex;Agentic+AI+%C2%B7+ML+%C2%B7+Computer+Vision;Cloud+architecture+on+AWS+%26+GCP;15+years+building+software" alt="Typing SVG" />
   </a>
 </p>
 
@@ -48,12 +48,12 @@ open_to: CTO and AI / Solutions Architect roles (remote)
 ## 📊 GitHub stats
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=davidtimana&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" />
-  <img height="170" src="https://streak-stats.demolab.com?user=davidtimana&theme=tokyonight&hide_border=true" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=davidtimana&theme=tokyonight" width="100%" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=davidtimana&theme=tokyo-night&hide_border=true&area=true" width="100%" />
+  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=davidtimana&theme=tokyonight" />
+  <img height="170" src="https://streak-stats.demolab.com?user=davidtimana&theme=tokyonight&hide_border=true" />
 </p>
 
 <p align="center">
