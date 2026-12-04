@@ -11,6 +11,8 @@
   <a href="https://www.supplyai.app"><img src="https://img.shields.io/badge/SupplyAI-111827?style=for-the-badge&logo=googlecloud&logoColor=38BDF8" /></a>
   <a href="https://www.lasecre.app"><img src="https://img.shields.io/badge/La%20Secre-111827?style=for-the-badge&logo=apple&logoColor=white" /></a>
   <a href="https://www.flexe.vip"><img src="https://img.shields.io/badge/Flexe-111827?style=for-the-badge&logo=vercel&logoColor=white" /></a>
+  <a href="https://huggingface.co/dtimana"><img src="https://img.shields.io/badge/Hugging%20Face-111827?style=for-the-badge&logo=huggingface&logoColor=FFD21E" /></a>
+  <a href="https://dev.to/davidtimana"><img src="https://img.shields.io/badge/dev.to-0A0A0A?style=for-the-badge&logo=devdotto&logoColor=white" /></a>
   <img src="https://komarev.com/ghpvc/?username=davidtimana&style=for-the-badge&color=0ea5e9&label=PROFILE+VIEWS" />
 </p>
 
@@ -35,6 +37,7 @@ open_to: CTO and AI / Solutions Architect roles (remote)
 | ⌚ **[La Secre](https://www.lasecre.app)** | Health monitoring for iPhone & Apple Watch: heart rate, SpO₂ and fall detection with real-time alerts to family and doctors |
 | 🛍️ **[Flexe](https://www.flexe.vip)** | AI-powered websites, e-commerce and mobile apps for SMBs, delivered in 3 days |
 | 🤖 **[ai-pr-reviewer](https://github.com/emprendimientos-david-angelica/genai-code-reviewer-flexe)** | Open-source GitHub App that reviews pull requests with Gemini |
+| 🧍 **[Fall detection demo](https://huggingface.co/spaces/dtimana/fall-detection-pose)** | Live Hugging Face Space: YOLO11-pose + keypoint rule detects falls from a regular camera · [write-up comparing 10 pose models](https://dev.to/davidtimana/i-tested-10-pose-estimation-models-to-detect-falls-with-a-cheap-wifi-camera-26cf) |
 | 👁️ **Face recognition R&D** | Computer-vision research with DeepFace and OpenCV |
 
 ## 🛠️ Tech stack
