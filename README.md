@@ -34,8 +34,8 @@ open_to: CTO and AI / Solutions Architect roles (remote)
 
 | Product | What it does |
 | --- | --- |
-| 🧾 **[SupplyAI](https://www.supplyai.app)** | AI-native POS, CRM, WhatsApp chatbot (RAG) and booking for SMBs · computer-vision stock audits · DIAN/SRI e-invoicing |
-| ⌚ **[La Secre](https://www.lasecre.app)** | Health monitoring for iPhone & Apple Watch: heart rate, SpO₂ and fall detection with real-time alerts to family and doctors |
+| 🧾 **[SupplyAI](https://www.supplyai.app)** | AI-native POS, CRM, WhatsApp chatbot (RAG) and booking for SMBs · computer-vision stock audits · DIAN/SRI e-invoicing<br/><a href="https://apps.apple.com/app/id6843518840"><img src="https://img.shields.io/badge/App%20Store-0D96F6?style=flat-square&logo=appstore&logoColor=white" /></a> <a href="https://play.google.com/store/apps/details?id=com.supplyai.app&referrer=utm_source%3Dgithub"><img src="https://img.shields.io/badge/Google%20Play-414141?style=flat-square&logo=googleplay&logoColor=white" /></a> |
+| ⌚ **[La Secre](https://www.lasecre.app)** | Health monitoring for iPhone & Apple Watch: heart rate, SpO₂ and fall detection with real-time alerts to family and doctors<br/><a href="https://apps.apple.com/us/app/lasecre/id6805251174?pt=129361052&ct=github&mt=8"><img src="https://img.shields.io/badge/App%20Store-0D96F6?style=flat-square&logo=appstore&logoColor=white" /></a> |
 | 🛍️ **[Flexe](https://www.flexe.vip)** | AI-powered websites, e-commerce and mobile apps for SMBs, delivered in 3 days |
 | 🤖 **[ai-pr-reviewer](https://github.com/emprendimientos-david-angelica/genai-code-reviewer-flexe)** | Open-source GitHub App that reviews pull requests with Gemini |
 | 🧍 **[Fall detection demo](https://huggingface.co/spaces/dtimana/fall-detection-pose)** | Live Hugging Face Space: YOLO11-pose + keypoint rule detects falls from a regular camera · [write-up comparing 10 pose models](https://dev.to/davidtimana/i-tested-10-pose-estimation-models-to-detect-falls-with-a-cheap-wifi-camera-26cf) |
